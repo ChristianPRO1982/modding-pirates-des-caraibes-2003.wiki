@@ -17,7 +17,9 @@ Il y a trois niveaux de quête ajoutés :
 ## S2 : Quête des amoureux
 | Début | Déclenchement | Objectif | Gain |
 | - | - | - | - |
-| Dès une nouvelle partie | Un personnage par ville / il apparait toujours dans la partie de la ville avec une probabilité de 1/6 d'apparaitre | De l'expérience adapté au niveau et de la réputation en hausse. |
+| Dès une nouvelle partie | Un personnage par ville / il apparait toujours dans la partie de la ville avec une probabilité de 1/6 d'apparaitre | Acheter pour le gentilhomme le cadeau de fiançailles pour sa promise | De l'expérience adapté au niveau et de la réputation en hausse. |
+
+Petite quête de rien du tout mais qui demande d'avoir de l'argent !
 
 > **DIVULGÂCHAGE :** Il y a une quête des amoureux par ville, les repères de pirates ne comptent pas. Si toutes les quêtes sont réalisées alors la guilde des Fleurs Bleues apparait pour donner un gros trésor en fonction de la change et du niveau du joueur.
 
@@ -28,14 +30,20 @@ Il y a trois niveaux de quête ajoutés :
 ## M1 : François l'Olonnais et le nouveau 'Pirate des Caraïbes'
 | Début | Déclenchement | Objectif | Gain |
 | - | - | - | - |
-| Dès une nouvelle partie | Un personnage par ville / il apparait toujours dans la partie de la ville avec une probabilité de 1/6 d'apparaitre | De l'expérience adapté au niveau et de la réputation en hausse. |
+| Après la fin de la quête principale du jeu officiel | Un personnage quelque part | Tout simplement prendre l'ensemble des ports du jeu. Tranquille ! | 200 diamants et 150 pépites d'or |
 
-> **DIVULGÂCHAGE :** Il y a une quête des amoureux par ville, les repères de pirates ne comptent pas. Si toutes les quêtes sont réalisées alors la guilde des Fleurs Bleues apparait pour donner un gros trésor en fonction de la change et du niveau du joueur.
+> **DIVULGÂCHAGE :** Quête de gros bourrin.
 
-## M2 [en construction]
-## M3 [en construction]
+## M2 : A la poursuite de Carmen San Diego
+Développement en cours. Sur la base du jeu éponyme.
+[en construction]
+## M3
+[en construction]
 
 # Grandes quêtes
-## B1 [en construction]
-## B2 [en construction]
-## B3 [en construction]
+## B1
+[en construction]
+## B2
+[en construction]
+## B3
+[en construction]
