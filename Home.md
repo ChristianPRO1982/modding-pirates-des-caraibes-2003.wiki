@@ -14,5 +14,8 @@ Non mais il va falloir faire des copier/coller dans les dossiers officiels et do
 
 > Je ne crée même pas des fichiers graphiques, aucun binaire.
 
+# Je ne vois pas les nouvelles quêtes !
+Ces nouvelles quêtes n'apparaissent que si vous lancer une nouvelle partie. Il y a une initialisation en début de partie essentielle pour générer des quêtes
+
 # Il y a quoi sur ce wiki ?
 Tout ce qui est intéressant sur les nouvelles quêtes avec quelques divulgâchages mais qui seront indiqués !
