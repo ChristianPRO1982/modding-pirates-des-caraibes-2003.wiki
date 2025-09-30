@@ -27,7 +27,7 @@ Petite quête de rien du tout mais qui demande d'avoir de l'argent !
 > **DIVULGÂCHAGE :** Il y a une quête des amoureux par ville, les repères de pirates ne comptent pas. Si toutes les quêtes sont réalisées alors la guilde des Fleurs Bleues apparait pour donner un gros trésor en fonction de la change et du niveau du joueur.
 
 ## S3 : tueur à gage
-[en construction]
+[🏗️ en construction 🏗️]
 
 # Quêtes moyennes
 ## M1 : François l'Olonnais et le nouveau 'Pirate des Caraïbes'
@@ -38,7 +38,7 @@ Petite quête de rien du tout mais qui demande d'avoir de l'argent !
 > **DIVULGÂCHAGE :** Quête de gros bourrin.
 
 ## M2 : A la poursuite de Carmen San Diego
-Développement en cours. Sur la base du jeu éponyme.
+🏗️ Développement en cours 🏗️. Sur la base du jeu éponyme.
 | Début | Déclenchement | Objectif | Gain |
 | - | - | - | - |
 | Après que Oxbay redevienne anglaise | Un capitaine à la solde de Silehard dans la prison de Redmond | Traquer les voleurs et les arrêter | pépites d'or en masse |
@@ -46,12 +46,12 @@ Développement en cours. Sur la base du jeu éponyme.
 > **DIVULGÂCHAGE :** On retrouve le principe du jeu éponyme. Un Soldat anglais suis le joueur partout. Il ne faut absolument pas l'enlever car il sert "d'ordinateur" pour créer le mandat d'arrêt.
 
 ## M3
-[en construction]
+[🏗️ en construction 🏗️]
 
 # Grandes quêtes
 ## B1
-[en construction]
+[🏗️ en construction 🏗️]
 ## B2
-[en construction]
+[🏗️ en construction 🏗️]
 ## B3
-[en construction]
+[🏗️ en construction 🏗️]
