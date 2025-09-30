@@ -6,6 +6,9 @@ Il y a trois niveaux de quête ajoutés :
 
 > **Note 2 :** ces nouvelles quêtes n'apparaissent que si vous lancer une nouvelle partie. Il y a une initialisation en début de partie essentielle pour générer des quêtes.
 
+# Malcolm
+Le personnage de Malcolm apparaît dans les ports l'après-midi et donne pas mal d'information sur les nouvelles quêtes.
+
 # Petites quêtes
 ## S1 : chasseur de trésor
 | Début | Déclenchement | Objectif | Gain |
