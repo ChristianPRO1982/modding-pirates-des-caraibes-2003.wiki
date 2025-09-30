@@ -36,7 +36,12 @@ Petite quête de rien du tout mais qui demande d'avoir de l'argent !
 
 ## M2 : A la poursuite de Carmen San Diego
 Développement en cours. Sur la base du jeu éponyme.
-[en construction]
+| Début | Déclenchement | Objectif | Gain |
+| - | - | - | - |
+| Après que Oxbay redevienne anglaise | Un capitaine à la solde de Silehard dans la prison de Redmond | Traquer les voleurs et les arrêter | pépites d'or en masse |
+
+> **DIVULGÂCHAGE :** On retrouve le principe du jeu éponyme. Un Soldat anglais suis le joueur partout. Il ne faut absolument pas l'enlever car il sert "d'ordinateur" pour créer le mandat d'arrêt.
+
 ## M3
 [en construction]
 
