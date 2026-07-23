@@ -11,9 +11,7 @@
 - 7. Armes, lieux, donjons et astuces de jeu
  
 ## Ordre conseillé et quêtes pouvant se bloquer
- 
-Pour une partie visant à voir le maximum de contenu sans modifier les fichiers du jeu, l'ordre prudent est le suivant :
- 
+
 1. Avancer normalement dans la **quête principale**, mais ne pas lancer trop tôt l'assaut final contre Greenford.
 2. Terminer **Étranges événements dans l'archipel** avant la prise de Greenford. La fin de l'assaut principal retire notamment le commandant de la prison de Greenford, alors que la quête des animistes utilise encore cette prison.
 3. À Quebradas Costillas, choisir entre **Artois Voysey** et **Nigel Blythe**. Les deux quêtes sont mutuellement exclusives dans une même partie normale :
