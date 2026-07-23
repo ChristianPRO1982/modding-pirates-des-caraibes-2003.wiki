@@ -51,13 +51,7 @@ Petite quête de rien du tout mais qui demande d'avoir de l'argent !
 
 > **DIVULGÂCHAGE :** On retrouve le principe du jeu éponyme. Un Soldat anglais suis le joueur partout. Il ne faut absolument pas l'enlever car il sert "d'ordinateur" pour créer le mandat d'arrêt.
 
-## M3
-[🏗️ en construction 🏗️]
-
 # Grandes quêtes
 ## B1
 [🏗️ en construction 🏗️]
-## B2
-[🏗️ en construction 🏗️]
-## B3
-[🏗️ en construction 🏗️]
+Ce sera un ensemble de sous-quêtes faisant parti d'un même arc narratif. En cours, juillet 2026.
