@@ -880,6 +880,12 @@ Cette ancienne quête issue du contenu restauré de NathanKell semble donc conse
 Ces missions sont générées dynamiquement et peuvent être proposées à nouveau au cours d’une même partie. Elles sont donc séparées des quêtes scénarisées one-shot.
  
 Le fichier `quests_reaction.c` contient également trois familles de missions générées dynamiquement. Elles ne constituent pas des quêtes scénarisées uniques et ne sont donc pas détaillées comme les histoires précédentes.
+
+| Mission            | Donneur                              | Condition principale                                                 | Délai                                | Argent                                                 | XP                      | Réputation   |
+| ------------------ | ------------------------------------ | -------------------------------------------------------------------- | -----------------------------------: | -----------------------------------------------------: | ----------------------: | -----------: |
+| Commerce           | Marchand de magasin                  | 100 unités de cale libres et aucune livraison active                 | 20 jours                             | Quantité × 10, arrondie à 100                          | Moitié de la prime      | +1           |
+| Escorte            | Tavernier puis `Quest trader`        | Réputation 25, un emplacement de compagnon libre et tirage favorable | 30 jours                             | Capacité × 8 + bonus de niveau                         | Prime + bonus de niveau | +1           |
+| Chasse aux pirates | Gouverneur prévu, déclencheur absent | Aucune chasse active                                                 | Aucun délai codé après acceptation   | Niveau × 1 000 + Commerce × 100, paiement non confirmé | Non confirmé            | Non confirmé |
  
 ### 5.1 - Commerce
  
