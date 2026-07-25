@@ -635,25 +635,14 @@ Ces quêtes sont jouables une seule fois par partie. Certaines sont longues ou c
  
 5. Si l’argent lui est prêté, le document indique qu’il peut être récupéré après un mois.
 
-# Comparaison des deux choix
+#### Comparaison des deux choix
 
 | Choix | Argent direct | XP | Réputation | Baldewyn |
 |-------|---------------:|---:|-----------:|----------|
 | Recrutement immédiat | -2 500 | 1 000 XP | 0 visible | Recruté immédiatement |
 | Prêt de 10 000 | +5 000 nets après un mois | 750 XP | +4 | Recrutable ensuite |
 
-## 1. Recruter Baldewyn
-
-### Avantages
-- Gain immédiat de **1 000 XP**.
-- Baldewyn devient immédiatement disponible comme **caissier**.
-
-### Inconvénients
-- Coût immédiat de **2 500 pièces d'or**.
-- Aucun gain de réputation.
-- Rentabilité financière inférieure à la branche du prêt.
-
-## Mon conseil
+#### Mon conseil
 
 Choisis le **prêt de 10 000 pièces d'or**, sauf si tu as absolument besoin d'un caissier immédiatement.
 
@@ -665,7 +654,7 @@ Tu obtiens :
 
 Le prêt est donc la branche la plus rentable dans la majorité des parties.
 
-## Anomalie technique
+***Anomalie technique***
 
 Le fichier `arnaud matton_dialog.c` contient une erreur de syntaxe :
 
