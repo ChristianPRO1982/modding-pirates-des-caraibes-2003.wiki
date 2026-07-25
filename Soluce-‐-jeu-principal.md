@@ -527,39 +527,92 @@ Ces quêtes sont jouables une seule fois par partie. Certaines sont longues ou c
 7. Retourner éventuellement voir le gouverneur pour obtenir une récompense supplémentaire en or.
  
 > Note : Le document indique que le passage final chez le gouverneur n’est pas nécessaire pour obtenir l’épée.
- 
-### 4.3 - Le fils de l’amiral espagnol
- 
+
+### 4.3 - Le fils de l'amiral espagnol
+
 **Condition de départ codée :** niveau 4 minimum.
- 
+
 > **Blocages :**
-> - refuser dès la proposition initiale désactive le déclencheur de la quête ;
-> - refuser la rançon ferme le journal `Lucas` ;
-> - accepter la rançon lance un timer d'environ **un mois**. À son expiration, les PNJ de la quête sont retirés, le journal est fermé et l'Espagne devient hostile au joueur.
- 
-**Départ :** Résidence du gouverneur à Isla Muelle
- 
-**Récompense :** Lucas Da Saldanha comme officier + récompense en or
- 
-1. Parler à Joaquin Da Saldanha, présent dans la résidence du gouverneur, qui recherche son fils Lucas.
- 
-2. Se rendre à Redmond et interroger le tavernier.
- 
-3. Apprendre que Lucas fréquentait Arabella, la fille de Silehard, et qu’elle se promène dans la jungle à l’extérieur de la ville.
- 
-4. Trouver Arabella et l’interroger. Elle affirme que Lucas est reparti voir son père.
- 
-5. Retourner à Isla Muelle : Joaquin annonce que son fils a été enlevé par des pirates.
- 
-6. Accepter d’apporter la rançon aux ravisseurs à la taverne de Falaise de Fleur.
- 
-7. Suivre les pirates jusqu’à leur repaire, remettre la rançon et récupérer Lucas.
- 
-8. Ramener Lucas à son père à Isla Muelle.
- 
-9. Accepter Lucas comme officier, ou le laisser dans la résidence pour le recruter plus tard.
- 
-> Note : Le document contient deux versions des montants : une version parle d’une rançon de 20 000 pièces et d’une récompense de 10 000 ; une autre détaille 2 000 de rançon, 3 000 versés pour les frais puis 10 000 de récompense, soit 13 000 au total. À vérifier selon la version du jeu.
+> - refuser la proposition initiale désactive définitivement le déclenchement de la quête ;
+> - refuser de transporter la rançon ferme le journal `Lucas` et met fin à la quête ;
+> - accepter la mission de rançon déclenche un délai d'un mois calendaire ;
+> - si le délai expire, les PNJ liés à la quête sont retirés, le journal est fermé et l'Espagne devient hostile au joueur.
+
+**Départ :** résidence du gouverneur à Isla Muelle.
+
+**Récompenses :**
+- 10 000 pièces d'or ;
+- 20 000 XP pour le groupe ;
+- 20 points de réputation ;
+- relation amicale avec l'Espagne ;
+- Lucas Da Saldanha comme officier.
+
+1. Se rendre dans la résidence du gouverneur à Isla Muelle à partir du niveau 4.
+
+2. Parler à Joaquin Da Saldanha, présent dans la résidence. Il explique que son fils Lucas a disparu et demande au joueur de le retrouver.
+
+3. Accepter de rechercher Lucas.
+
+   Refuser à cette étape désactive définitivement la quête.
+
+4. Se rendre à Redmond et interroger le tavernier.
+
+5. Apprendre que Lucas fréquentait Arabella Silehard, la fille du gouverneur anglais, et qu'elle se promène dans la jungle à l'extérieur de la ville.
+
+6. Trouver Arabella dans la jungle de Redmond et l'interroger.
+
+   Elle affirme que Lucas est reparti à Isla Muelle pour revoir son père.
+
+7. Retourner dans la résidence du gouverneur à Isla Muelle.
+
+8. Parler de nouveau à Joaquin Da Saldanha.
+
+   Il annonce que Lucas n'est jamais revenu et qu'il a été enlevé par des pirates.
+
+9. Accepter de remettre la rançon aux ravisseurs.
+
+   Joaquin confie au joueur **20 000 pièces d'or** destinées aux pirates.
+
+   Refuser cette mission ferme le journal `Lucas` et met fin à la quête.
+
+10. Se rendre à la taverne de Falaise de Fleur avant l'expiration du délai d'un mois.
+
+11. Observer les deux pirates présents dans la taverne, puis suivre Billy Brock lorsqu'il quitte les lieux.
+
+12. Suivre le pirate à travers Falaise de Fleur jusqu'au repaire des ravisseurs.
+
+13. Entrer dans le repaire et parler aux pirates.
+
+14. Remettre les **20 000 pièces d'or** confiées par Joaquin.
+
+   La rançon est entièrement avancée par Joaquin : son paiement ne représente donc aucun coût net pour le joueur, à condition de ne pas avoir dépensé cet argent.
+
+15. Récupérer Lucas Da Saldanha.
+
+16. Quitter le repaire avec Lucas et retourner à Isla Muelle.
+
+17. Ramener Lucas à son père dans la résidence du gouverneur.
+
+18. Recevoir les récompenses suivantes :
+
+   - **10 000 pièces d'or** ;
+   - **20 000 XP** pour le groupe ;
+   - **20 points de réputation** ;
+   - rétablissement d'une relation amicale avec l'Espagne.
+
+19. Parler à Lucas.
+
+20. Accepter Lucas comme officier ou refuser temporairement son recrutement.
+
+   S'il n'est pas recruté immédiatement, Lucas reste dans la résidence d'Isla Muelle et peut être engagé plus tard.
+
+> **Montants utilisés dans cette version du jeu :**
+> - rançon confiée par Joaquin : **20 000 pièces d'or** ;
+> - rançon remise aux pirates : **20 000 pièces d'or** ;
+> - coût net de la rançon pour le joueur : **0** ;
+> - récompense finale : **10 000 pièces d'or**.
+>
+> La variante mentionnant une rançon de 2 000 pièces, 3 000 pièces de frais et un total de 13 000 pièces reçues correspond à une autre version ou adaptation 
  
 ### 4.4 - Une fille gagnée aux cartes
  
