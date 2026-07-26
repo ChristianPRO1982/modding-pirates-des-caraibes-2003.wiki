@@ -22,6 +22,21 @@
 6. Pour **Le fils de l'amiral espagnol**, accepter la quête et la rançon si l'objectif est de la terminer. Après le déclenchement de la rançon, un délai d'environ **un mois** est lancé ; son expiration ferme la quête.
 7. Pour accéder ensuite à **Les problèmes de Zaid Murro**, terminer correctement l'escorte de **Vigila Mendes** et surtout garder son navire en vie. La mort de Vigila ferme son journal et retire Zaid Murro de la scène.
 8. Une fois ces contenus sensibles terminés, poursuivre la quête principale jusqu'à la prise de Greenford puis jusqu'à la fin.
+
+### Aide pour les quêtes secondaires
+
+Pour découvrir les quêtes secondaires, prenez l'habitude de visiter chaque colonie à pied. À chaque arrivée, faites un passage par le port, la taverne, le magasin, la résidence du gouverneur et l'église, et parlez aux PNJ nommés rencontrés. Revenez régulièrement dans les tavernes et magasins : certaines missions sont répétables ou n'apparaissent qu'après avoir progressé ailleurs. Jouer occasionnellement aux dés peut également déclencher une quête particulière.
+
+Explorez aussi les rues, jungles et colonies pirates : certaines quêtes commencent par une rencontre directe et non par un dialogue avec un donneur de quête classique.
+
+| Lieu à visiter | Ce qu'il faut faire | Exemples |
+| --- | --- | --- |
+| Port | Parler aux PNJ nommés présents sur les quais | Rys Bloom, Zaid Murro |
+| Taverne | Parler au tavernier, aux clients nommés et aux joueurs de dés | Toff, Baldewyn, Thierry, fille gagnée aux cartes |
+| Magasin | Demander du travail au marchand | Thomas O'Reily, Vigila Mendes, missions de commerce |
+| Résidence | Parler au gouverneur et aux autres PNJ présents | Fils de l'amiral, corvette anglaise |
+| Église | Parler au prêtre et aux PNJ particuliers | Brebis égarée |
+| Rues / jungle | Explorer et parler aux PNJ rencontrés | Patric Cardone, Artois/Nigel, suite de Thierry | 
  
 ### Blocages confirmés ou fortement indiqués par le code
  
